@@ -1,5 +1,7 @@
 # easy-tpcu
 
+> **已停止維護（2026-12-11）。** 這個工具連線學校系統時沒有驗證 TLS 憑證，請不要再用它送出帳號密碼。校務系統的登入與查詢改由 [tpcu-mcp](https://github.com/alaner652/tpcu-mcp) 維護。
+
 `easy-tpcu` 是一個用 Python 撰寫的自動化工具，用於登入臺北城市科技大學校務系統，依指定日期區間查詢缺曠 / 請假紀錄，解析回傳的 HTML 表格，並透過 Discord Webhook 發送即時通知。
 
 這個工具的目標很單純：直接打 API 查詢、整理成清楚的摘要與表格，再送到 Discord。
